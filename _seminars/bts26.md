@@ -74,9 +74,10 @@ Some familiarity with what a regular sequence is would be helpful but far from n
 ##### Week 8 -- November 20, 2026
 **Speaker:** Miles Mai
 
-**Title:** TBA
+**Title:** Tensor Networks: Linear Algebra with Pictures
 
-**Abstract:** TBA
+**Abstract:** Tensor networks are just linear algebra, but with pictures! They give a diagrammatic way to handle vectors, matrices, and, more generally, tensors that avoids the pile-up of indices in the usual notation. We’ll start by defining tensors and tensor networks and seeing familiar operations, like matrix multiplication and the trace, as simple diagrams. Then we’ll look at an application: the tensor train, which breaks a large tensor into a chain of small ones. When the tensor has hidden low-rank structure, this can greatly reduce the cost of storing and working with it. Only a background in undergraduate linear algebra will be assumed.
+
 
 
 ##### Week 10 -- December 4, 2026
