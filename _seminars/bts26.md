@@ -83,6 +83,6 @@ Some familiarity with what a regular sequence is would be helpful but far from n
 ##### Week 10 -- December 4, 2026
 **Speaker:** Andrew Aguilar
 
-**Title:** TBA
+**Title:** When Factoring Polynomials is a Group Effort
 
-**Abstract:** TBA
+**Abstract:** Everyone remembers computing the characteristic polynomial of a matrix; subtract x from the diagonal and take the determinant. Luckily you probably didn’t have to worry too much about factoring the polynomials. Frobenius on the other hand wanted to see how difficult he could make the problem for himself. He proposed taking the multiplication table of a finite group and treating every group element as a variable. The determinant gives you a polynomial, but how does it factor? It turns out the factors are strongly related to the representation theory of the finite group. We will review some representation theory and then use it to factor polynomials that would make any undergrad rethink their major.
