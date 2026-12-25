@@ -22,11 +22,11 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-Hello! I'm a third-year PhD student in mathematics at the University of Washington. My mathematical interests are mainly in algebraic combinatorics (with assorted interests in algebraic geometry and representation theory). Broadly, I enjoy learning about combinatorics in connection with algebra and geometry and finding ways in which all three overlap. I am also generally enthusiastic about (mathematical) pedagogy and thinking about how to share math with people. 
+Hello! I'm a third-year PhD student in mathematics at the University of Washington, advised by <a href="https://sites.math.washington.edu/~vinzant/">Cynthia Vinzant</a>. My mathematical research is mainly in algebraic combinatorics, with a particular interest in matroids and Lorentzian polynomials. Very broadly, I enjoy thinking about what algebraic and geometric ideas can tell us about combinatorial constructions and how these connections work. I am also generally enthusiastic about (mathematical) pedagogy and love to share math with people and think about how to do so clearly and effectively. 
 
-I graduated from Cornell University in December 2023 with a bachelor's in mathematics and computer science. I enjoy language in many forms -- some wayward academic interests include <a href="https://github.com/etalang/jaek">programming languages</a>, <a href="https://github.com/blu-bird/agda-unimath">formal verification</a>, and linguistics. I don't think about these things as much anymore, but I love to hear about them!
+I graduated from Cornell University in December 2023 with a bachelor's in mathematics and computer science, where I also studied programming languages and formal methods. I sometimes think about how these formal methods can be <a href="https://github.com/blu-bird/agda-unimath">applied</a> to mathematics, and I love to hear and <a href="https://uwplse.org/meet">talk</a> about it sometimes. 
 
-Outside of academics, in my free time I like playing games (on boards or otherwise) and doing puzzles (so much that sometimes I spend a <a href="https://puzzles.mit.edu/">whole weekend</a> on them). 
+Outside of academics, in my free time I practice various forms of street and club <a href="https://www.massivemonkees.com/the-beacon-studio">dance</a>, play games (on boards or otherwise), and do <a href="https://puzzles.mit.edu/">puzzles</a>. 
 
 <!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
