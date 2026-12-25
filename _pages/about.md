@@ -22,7 +22,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-Hello! I'm a third-year PhD student in mathematics at the University of Washington, advised by <a href="https://sites.math.washington.edu/~vinzant/">Cynthia Vinzant</a>. My mathematical research is mainly in algebraic combinatorics, with a particular interest in matroids and Lorentzian polynomials. Very broadly, I enjoy thinking about what algebraic and geometric ideas can tell us about combinatorial constructions and how these connections work. I am also generally enthusiastic about (mathematical) pedagogy and love to share math with people and think about how to do so clearly and effectively. 
+Hello! I'm a third-year PhD student in mathematics at the University of Washington, advised by <a href="https://sites.math.washington.edu/~vinzant/">Cynthia Vinzant</a>. My mathematical research is mainly in algebraic combinatorics, with a particular interest in matroids and Lorentzian polynomials. Very broadly, I enjoy thinking about what algebraic and geometric ideas can tell us about combinatorial constructions and how these connections work. I am also generally enthusiastic about (mathematical) pedagogy; I love to share math with people and think about how to do so clearly and effectively. 
 
 I graduated from Cornell University in December 2023 with a bachelor's in mathematics and computer science, where I also studied programming languages and formal methods. I sometimes think about how these formal methods can be <a href="https://github.com/blu-bird/agda-unimath">applied</a> to mathematics, and I love to hear and <a href="https://uwplse.org/meet">talk</a> about it sometimes. 
 

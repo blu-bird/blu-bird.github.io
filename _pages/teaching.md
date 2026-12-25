@@ -37,10 +37,10 @@ Mentoring
 Washington Directed Reading Program (WDRP)
 </h5>
 <ul>
-    <li><strong>Algebraic Graph Theory</strong>, with Tanmay Kulkarni, about algebraic and spectral graph theory [Sp '26]</li>
-    <li><strong>Computer-Assisted Proofs</strong>, with Anupritaa Parasnis, about automated proof with Rocq [Wi '26]</li>
-    <li><strong>Geometry of (Infinite) Groups</strong>, with Toprak Yildirim, about combinatorial/geometric group theory [Au '25]</li>
-    <li><strong>Computer-Assisted Proofs</strong>, with Alexandre Lipson and Jonathan Ly, about homotopy type theory [Sp '25]</li>
+    <li><strong>Algebraic Graph Theory</strong>, with T. K., about algebraic and spectral graph theory [Sp '26]</li>
+    <li><strong>Computer-Assisted Proofs</strong>, with A. P., about automated proof with Rocq [Wi '26]</li>
+    <li><strong>Geometry of (Infinite) Groups</strong>, with T. Y., about combinatorial/geometric group theory [Au '25]</li>
+    <li><strong>Computer-Assisted Proofs</strong>, with A. L. and J. L., about homotopy type theory [Sp '25]</li>
 </ul>
 
 <h3>

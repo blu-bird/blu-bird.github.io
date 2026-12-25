@@ -3,7 +3,7 @@ layout: page
 title: Back to School Seminar (AU '25)
 description: grad students share math they've been up to this summer
 img: assets/img/bts-sem-icon.png
-importance: 2
+importance: 3
 notes: 
 # category: work
 # related_publications: einstein1956investigations, einstein1950meaning
